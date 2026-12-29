@@ -5,3 +5,5 @@ __pycache__/
 *.ilean
 *.log
 packed_4331_verification.txt
+generic_split/
+packed_generic_verification.txt
