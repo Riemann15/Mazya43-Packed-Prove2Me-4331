@@ -1,0 +1,5 @@
+*.lean -text
+*.py -text
+*.zip -text
+*.sha256 -text
+*.yml text eol=lf

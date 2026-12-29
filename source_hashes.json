@@ -1,0 +1,12 @@
+{
+  "packed/PackedBasic.lean": "d3cc446ea2ff05a2fcb3a2e504dd40e2b39a1cef877e7a946994f5954f03a1e8",
+  "packed/TreeMath.lean": "c74ea077db94b8c4adffebf5daea6bd1ca9e0803b5d7b60bd78b08afe5c193b4",
+  "packed/PackedMath.lean": "7fae5b60969c4c6dc05cd1ae7ff91de5d9af19019b4c878dfaf0d8f34ab26852",
+  "packed/PackedPolynomial.lean": "c0abd481c0dbc474a6e8aa88ec4c8973f349334537c24214e3c12080456d8d61",
+  "packed/PackedCertificate.lean": "c573f3cf36babfb613b2ec9757114f7433cd6ae30d7d8ea3c1d4defe1d2c4103",
+  "packed/FrequencyBridge.lean": "dd5fd6925941250826f0e51179d6945a23fed335fcc2f60d1e56726417d81834",
+  "packed/verify_packed.py": "02b40f0a5c848959206d75599924e10aa5af24e060e80e34d7464a2cebb68c43",
+  "packed/generated_sources.zip": "acb3ac1e993298c25be81822ee3039a2b5214ca5b31eb82592a5bfd5bfb15479",
+  "packed/generated_sources.sha256": "447b01804e3fefbec91dfef735025c93bd8179804eebc509089c62f0d2a5ba15",
+  "analytic/FourierBridge.lean": "10e694329e524b4537d5e9c2f1a50548fcd8434af6705c87a02604e7ecb575fe"
+}
